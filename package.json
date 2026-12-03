@@ -1,0 +1,1 @@
+{"name":"iban-batch-check","version":"0.1.0","description":"Offline check of IBAN lists from client CSV files.","type":"module","scripts":{"test":"node --test test/"},"license":"MIT"}
